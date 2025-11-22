@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+build/
+develop-eggs/
+dist/
+eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.manifest
+*.spec
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Streamlit-specific
+.streamlit/secrets.toml  # Contains sensitive information like API keys or database credentials
+.streamlit/config.toml   # May contain local configuration not intended for sharing
+*.pth
+# *.pickle
+sample/
+ .DS_Store
